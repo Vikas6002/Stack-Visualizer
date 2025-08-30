@@ -1,0 +1,110 @@
+#heading{
+    text-align: center;
+    font-weight: bolder;
+    font-size: xx-large;
+    font-family: cursive;
+}
+#main-container{
+    overflow: hidden;
+    border: 3px solid black;
+    background-color: #75F4F4;
+    height:70vh;
+    width: 100vh;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: flex-start;
+    font-family: cursive;
+}
+body{
+    background-color: #90E0F3;
+}
+#display-stack{
+    margin: 0 auto;
+    background-color: rgb(6, 139, 255);
+    height: 70vh;
+    width: 50vh;
+    border-right: 4px solid black;
+}
+#actions{
+    width: 50vh;
+    background-color: blue;
+    gap: 10px;
+    height: 70vh;
+}
+#inp{
+    align-content: center;
+    text-align: center;
+    width: 40vh;
+    height: 6vh;
+    border-radius: 2vh;
+    font-size: xx-large;
+    color: black;
+    font-weight: bold;
+    margin-left: 4vh;
+    margin-top: 10px;
+    font-family: cursive;
+}
+#Stk{
+    background-color: bisque;
+    width: 15vh;
+    height: 50vh;
+    margin: auto;
+    margin-top: 25px;
+    border: 3px solid black;
+    border-radius: 4px;
+    border-top: none;
+    display: flex;
+    flex-direction: column;
+}
+.buttons{
+    height: 8vh;
+    margin: 1vh;
+    margin-right: 0vh;
+    border-radius: 25px;
+    border: 3px solid black;
+    background-color: hsl(0, 10%, 94%);
+    width: 15vh;
+}
+.buttons:hover{
+    background-color: hsl(0, 1%, 85%);;
+}
+.buttons:active{
+    background-color: hsl(0, 10%, 80%);
+}
+.labels{
+    margin: 14px;
+    margin-top: 4px;
+}
+input{
+    border-radius: 15px;
+    width: 20vh;
+    height: 25px;
+    margin-left: 2vh;
+    outline: none;
+    background-color: hsl(0, 10%, 98%);
+    text-align: center;
+}
+input:hover{
+    background-color: hsl(0, 1%, 90%);
+}
+input:active {
+    background-color: hsl(0, 10%, 86%);
+}
+#Message{
+    justify-content: center;
+    align-content: center;
+    margin-left: 30%;
+}
+#Message-Box{
+    height: 25vh;
+    width: 45vh;
+    margin: 20px;
+    margin-bottom: 10px;
+    background-color: #FFFFE3;
+}
+#Final-Ops{
+    margin: 20px;
+    
+}

@@ -1,0 +1,167 @@
+/* Heading */
+#heading {
+    text-align: center;
+    font-weight: bolder;
+    font-size: xx-large;
+    font-family: cursive;
+    color: #0d1b2a;
+    text-shadow: 2px 2px #75F4F4;
+    margin-bottom: 15px;
+}
+
+/* Main Container */
+#main-container {
+    overflow: hidden;
+    border: 3px solid black;
+    background: linear-gradient(145deg, #75F4F4, #90E0F3);
+    height: 70vh;
+    width: 100vh;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: flex-start;
+    font-family: cursive;
+    transition: transform 0.3s ease-in-out;
+}
+
+#main-container:hover {
+    transform: scale(1.01);
+}
+
+/* Stack Display Section */
+#display-stack {
+    margin: 0 auto;
+    background: linear-gradient(to bottom, #1d3557, #457b9d);
+    height: 70vh;
+    width: 50vh;
+    border-right: 4px solid black;
+    border-radius: 20px 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    color: white;
+}
+
+/* Input Field */
+#inp {
+    text-align: center;
+    width: 40vh;
+    height: 6vh;
+    border-radius: 2vh;
+    font-size: xx-large;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+    font-family: cursive;
+    border: 2px solid #000;
+    box-shadow: inset 0px 3px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+#inp:focus {
+    border-color: #f77f00;
+    background-color: #fff4e6;
+    transform: scale(1.05);
+}
+
+/* Stack Box */
+#Stk {
+    background-color: bisque;
+    width: 18vh;
+    height: 50vh;
+    margin-top: 25px;
+    border: 3px solid black;
+    border-radius: 10px;
+    border-top: none;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Actions Panel */
+#actions {
+    width: 50vh;
+    background: linear-gradient(to bottom, #023e8a, #0077b6);
+    gap: 10px;
+    height: 70vh;
+    border-radius: 0 20px 20px 0;
+    color: white;
+    padding-top: 15px;
+}
+
+/* Buttons */
+.buttons {
+    height: 8vh;
+    margin: 1vh;
+    border-radius: 25px;
+    border: 3px solid black;
+    background-color: hsl(0, 10%, 94%);
+    width: 15vh;
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.buttons:hover {
+    background-color: hsl(0, 1%, 85%);
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.buttons:active {
+    background-color: hsl(0, 10%, 80%);
+    transform: scale(0.95);
+}
+
+/* Labels and Inputs in Actions */
+.labels {
+    margin: 14px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#form-content input {
+    border-radius: 15px;
+    width: 20vh;
+    height: 30px;
+    margin-left: 1vh;
+    outline: none;
+    background-color: hsl(0, 10%, 98%);
+    text-align: center;
+    transition: 0.2s;
+}
+
+#form-content input:focus {
+    background-color: #fff4e6;
+    border: 2px solid #f77f00;
+}
+
+/* Message */
+#Message {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#Message-Box {
+    height: 25vh;
+    width: 45vh;
+    margin: 20px;
+    margin-bottom: 10px;
+    background-color: #FFFFE3;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: inset 0px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+#Final-Ops {
+    margin: 20px;
+    font-size: large;
+    color: #1d3557;
+    font-weight: bold;
+}

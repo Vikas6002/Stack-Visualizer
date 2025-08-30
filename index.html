@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack Visualizer</title>
+    <link rel="stylesheet" href="./claude2.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <h1 id="heading">Stack Visualizer</h1>
+
+    <div id="main-container">
+        <div id="display-stack">
+            <input type="text" name="" id="inp" placeholder="Enter the value">
+            <div id="Stk">
+                <p id="stkele"></p>
+            </div>
+        </div>
+        <div id="actions">
+            <div id="but">
+                <button class="buttons" onclick="Push_Element()" id="push">Push</button>
+                <button class="buttons" onclick="Pop_Stack()" id="pop">Pop</button>
+                <button class="buttons" onclick="Reset()" id="Reset">Reset</button>
+            </div>
+            <div id="txt">
+                <form action="" id="form-content" >
+                    <label class="labels" for="">Top of the Stack : </label>
+                    <input class="labels" type="text" name="" id="Top_Ele" class="outputs">
+                    <br>
+                    <label class="labels" for="">Last Item Pushed : </label>
+                    <input class="labels" type="text" name="" id="Last_Pushed" class="outputs">
+                    <br>
+                    <label class="labels" for="">Last Item Popped : </label>
+                    <input class="labels" type="text" name="" id="Last_Pop" class="outputs">
+                    <br>
+                    <label class="labels" for="">Size of the Stack : </label>
+                    <input type="text" id="Stk_Size" class="outputs">
+                </form>
+            </div>
+            
+                    <h3 id="Message">Message-Box</h3>
+                    <div id="Message-Box">
+                        <p id="Final-Ops">
+                            The last operation is :
+                        </p>
+                    </div>
+
+                
+        </div>
+    </div>
+</body>
+</html>
